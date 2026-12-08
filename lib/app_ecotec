@@ -11,8 +11,7 @@ class MyApp extends StatelessWidget {
       home: Scaffold(
         appBar: AppBar(
           title: const Text('LAB 1 - ECOTEC'),
-          backgroundColor: Colors.blue,
-        ),
+          backgroundColor: Colors.blue,Y/&66666 vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
         body: const Center(
           child: Text(
             'Hola ECOTEC - Santiago Yepez',
