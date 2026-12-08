@@ -1,0 +1,32 @@
+import 'package:flutter/material.dart';
+import '../services/api_service.dart';
+import '../models/producto.dart';
+
+class CatalogoScreen extends StatelessWidget {
+  final api = ApiService();
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text('GUIA WEB - Computadoras')),
+      body: FutureBuilder<List<Producto>>(
+        future: api.getProductosGuiaWeb(),
+        builder: (context, snapshot) {
+          if (snapshot.connectionState == ConnectionState.waiting) return Center(child: CircularProgressIndicator());
+          if (snapshot.hasError) return Center(child: Text('Sin internet'));
+          final productos = snapshot.data!;
+          return ListView.builder(
+            itemCount: productos.length,
+            itemBuilder: (context, i) {
+              final p = productos[i];
+              return ListTile(
+                leading: Image.network(p.thumbnail, width: 60, errorBuilder: (c,e,s)=> Icon(Icons.computer)),
+                title: Text(p.title),
+                subtitle: Text('\$${p.price} - Guia Web'),
+              );
+            },
+          );
+        },
+      ),
+    );
+  }
+}
