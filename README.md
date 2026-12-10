@@ -1,25 +1,21 @@
-<<<<<<< HEAD
-# Guia Web - Santiago Yepez
-Tel 12345678 - ventas@guiaweb.com
-Catalogo 5 laptops con Detalle, Buscador, Carrito Venta y Devolucion
-Link: https://santiago-1983.github.io/actividad-integradora-guia-web/
-Correr: flutter run -d chrome --web-port 5000
-=======
-# lab1_fixed
+﻿# GUIA WEB - Computadoras y Accesorios
 
-A new Flutter project.
+Tienda web de computadoras y accesorios hecha en Flutter.
 
-## Getting Started
+## Links
+- Repo: https://github.com/Santiago-1983/actividad-integradora-guia-web
+- Pagina en vivo: https://santiago-1983.github.io/actividad-integradora-guia-web/
 
-This project is a starting point for a Flutter application.
+## Mejoras implementadas
+1. Carrito con numerito rojo, lista, botones + y -, Quitar, Total y Vaciar carrito.
+2. Detalle con RAM, Disco, Procesador, Pantalla, Bateria, Peso, Sistema, Garantia y boton Regresar al Menu Principal.
+3. Accesorios: Mouse $25, Teclado $45, Disco 1TB $65, Audifonos $30, Mochila $35, Base $28. Todos se agregan al carrito.
 
-A few resources to get you started if this is your first Flutter project:
+## Contacto
+- Telefono: 123456789
+- Correo: guiaweb@ecotec.edu.ec
+- Direccion: Av. Principal, Guayaquil
+- Ciudad: Guayaquil - Ecuador
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
->>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
+## Como correr
+flutter run -d chrome
