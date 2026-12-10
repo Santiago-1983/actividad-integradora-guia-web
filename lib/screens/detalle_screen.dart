@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../models/producto.dart';
+import '../services/carrito.dart';
 
 class DetalleScreen extends StatelessWidget {
   final Producto producto;
@@ -27,3 +28,4 @@ class DetalleScreen extends StatelessWidget {
     );
   }
 }
+
