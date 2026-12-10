@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
+    "name": "mi_app",
+    "short_name": "mi_app",
+=======
     "name": "lab1_fixed",
     "short_name": "lab1_fixed",
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
