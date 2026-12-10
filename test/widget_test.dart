@@ -8,7 +8,11 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
+<<<<<<< HEAD
 import 'package:mi_app/main.dart';
+=======
+import 'package:lab1_fixed/main.dart';
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
 
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {

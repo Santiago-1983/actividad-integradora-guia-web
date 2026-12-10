@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 name: mi_app
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
@@ -37,10 +38,29 @@ dependencies:
   cupertino_icons: ^1.0.8
   shared_preferences: ^2.5.6
   http: ^1.6.0
+=======
+name: actividad_integradora_guia_web
+description: "Actividad Integradora - Guia Web - Venta de computadoras y soporte tecnico ECOTEC"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.0
+  flutter_riverpod: ^2.5.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+<<<<<<< HEAD
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
@@ -90,3 +110,9 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+=======
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05

@@ -33,7 +33,11 @@ static void my_application_activate(GApplication* application) {
   // gtk_header_bar_set_show_close_button(header_bar, TRUE);
   // gtk_window_set_titlebar(window, GTK_WIDGET(header_bar));
 
+<<<<<<< HEAD
   gtk_window_set_title(window, "mi_app");
+=======
+  gtk_window_set_title(window, "lab1_fixed");
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
 
   g_autoptr(FlDartProject) project = fl_dart_project_new();
   fl_dart_project_set_dart_entrypoint_arguments(

@@ -73,6 +73,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.0.9"
+<<<<<<< HEAD
   cupertino_ui:
     dependency: transitive
     description:
@@ -81,6 +82,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.7"
+=======
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
   fake_async:
     dependency: transitive
     description:
@@ -97,6 +100,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.2.0"
+<<<<<<< HEAD
   file:
     dependency: transitive
     description:
@@ -105,6 +109,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "7.0.1"
+=======
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
   flutter:
     dependency: "direct main"
     description: flutter
@@ -114,6 +120,7 @@ packages:
     dependency: "direct dev"
     description:
       name: flutter_lints
+<<<<<<< HEAD
       sha256: "3105dc8492f6183fb076ccf1f351ac3d60564bff92e20bfc4af9cc1651f4e7e1"
       url: "https://pub.dev"
     source: hosted
@@ -123,16 +130,49 @@ packages:
     description: flutter
     source: sdk
     version: "0.0.0"
+=======
+      sha256: "3f41d009ba7172d5ff9be5f6e6e6abb4300e263aab8866d2a0842ed2a70f8f0c"
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.0.0"
+  flutter_riverpod:
+    dependency: "direct main"
+    description:
+      name: flutter_riverpod
+      sha256: "9532ee6db4a943a1ed8383072a2e3eeda041db5657cdf6d2acecf3c21ecbe7e1"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.6.1"
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
   flutter_test:
     dependency: "direct dev"
     description: flutter
     source: sdk
     version: "0.0.0"
+<<<<<<< HEAD
   flutter_web_plugins:
     dependency: transitive
     description: flutter
     source: sdk
     version: "0.0.0"
+=======
+  hive:
+    dependency: "direct main"
+    description:
+      name: hive
+      sha256: "8dcf6db979d7933da8217edcec84e9df1bdb4e4edc7fc77dbd5aa74356d6d941"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.2.3"
+  hive_flutter:
+    dependency: "direct main"
+    description:
+      name: hive_flutter
+      sha256: dca1da446b1d808a51689fb5d0c6c9510c0a2ba01e22805d492c73b68e33eecc
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.1.0"
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
   hooks:
     dependency: transitive
     description:
@@ -157,6 +197,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.1.2"
+<<<<<<< HEAD
   intl:
     dependency: transitive
     description:
@@ -165,6 +206,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.20.3"
+=======
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
   jni:
     dependency: transitive
     description:
@@ -173,6 +216,17 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.2.1"
+<<<<<<< HEAD
+=======
+  jni_flutter:
+    dependency: transitive
+    description:
+      name: jni_flutter
+      sha256: "586594ad345b403bda8a794b0b8a9e34298238b86c2a7d7f15160b092fe9ef3d"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.1.0"
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
   jni_util:
     dependency: transitive
     description:
@@ -209,10 +263,17 @@ packages:
     dependency: transitive
     description:
       name: lints
+<<<<<<< HEAD
       sha256: "12f842a479589fea194fe5c5a3095abc7be0c1f2ddfa9a0e76aed1dbd26a87df"
       url: "https://pub.dev"
     source: hosted
     version: "6.1.0"
+=======
+      sha256: "976c774dd944a42e83e2467f4cc670daef7eed6295b10b36ae8c85bcbf828235"
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.0.0"
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
   listen:
     dependency: transitive
     description:
@@ -245,6 +306,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.13.0"
+<<<<<<< HEAD
   material_ui:
     dependency: "direct main"
     description:
@@ -253,6 +315,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.11.1"
+=======
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
   meta:
     dependency: transitive
     description:
@@ -285,6 +349,33 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.9.1"
+<<<<<<< HEAD
+=======
+  path_provider:
+    dependency: transitive
+    description:
+      name: path_provider
+      sha256: a7f4874f987173da295a61c181b8ee71dab59b332a486b391babf26a1b884825
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.1.6"
+  path_provider_android:
+    dependency: transitive
+    description:
+      name: path_provider_android
+      sha256: "69cbd515a62b94d32a7944f086b2f82b4ac40a1d45bebfc00813a430ab2dabcd"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.3.1"
+  path_provider_foundation:
+    dependency: transitive
+    description:
+      name: path_provider_foundation
+      sha256: "2a376b7d6392d80cd3705782d2caa734ca4727776db0b6ec36ef3f1855197699"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.6.0"
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
   path_provider_linux:
     dependency: transitive
     description:
@@ -341,6 +432,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.1"
+<<<<<<< HEAD
   shared_preferences:
     dependency: "direct main"
     description:
@@ -397,6 +489,16 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.4.1"
+=======
+  riverpod:
+    dependency: transitive
+    description:
+      name: riverpod
+      sha256: "59062512288d3056b2321804332a13ffdd1bf16df70dcc8e506e411280a72959"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.6.1"
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
   sky_engine:
     dependency: transitive
     description: flutter
@@ -418,6 +520,17 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.12.2"
+<<<<<<< HEAD
+=======
+  state_notifier:
+    dependency: transitive
+    description:
+      name: state_notifier
+      sha256: b8677376aa54f2d7c58280d5a007f9e8774f1968d1fb1c096adcb4792fba29bb
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.0"
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
   stream_channel:
     dependency: transitive
     description:
@@ -499,5 +612,10 @@ packages:
     source: hosted
     version: "3.1.4"
 sdks:
+<<<<<<< HEAD
   dart: ">=3.14.0 <4.0.0"
   flutter: ">=3.47.0"
+=======
+  dart: ">=3.13.0 <4.0.0"
+  flutter: ">=3.38.4"
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05

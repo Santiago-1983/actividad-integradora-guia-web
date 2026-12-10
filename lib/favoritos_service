@@ -1,0 +1,13 @@
+import 'package:hive/hive.dart';
+
+class FavoritosService {
+  static Future<void> toggleFavorito(Map producto) async {
+    var box = await Hive.openBox('favoritos_guiaweb');
+    String id = producto['id'].toString();
+    if (box.containsKey(id)) {
+      box.delete(id);
+    } else {
+      box.put(id, producto);
+    }
+  }
+}

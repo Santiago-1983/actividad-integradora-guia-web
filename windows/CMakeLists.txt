@@ -1,10 +1,18 @@
 # Project-level configuration.
 cmake_minimum_required(VERSION 3.14)
+<<<<<<< HEAD
 project(mi_app LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
 set(BINARY_NAME "mi_app")
+=======
+project(lab1_fixed LANGUAGES CXX)
+
+# The name of the executable created for the application. Change this to change
+# the on-disk name of your application.
+set(BINARY_NAME "lab1_fixed")
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.

@@ -15,7 +15,11 @@
                   <BuildableReference
                      BuildableIdentifier = "primary"
                      BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
                      BuildableName = "mi_app.app"
+=======
+                     BuildableName = "lab1_fixed.app"
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
                      BlueprintName = "Runner"
                      ReferencedContainer = "container:Runner.xcodeproj">
                   </BuildableReference>
@@ -33,7 +37,11 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
                BuildableName = "mi_app.app"
+=======
+               BuildableName = "lab1_fixed.app"
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
                BlueprintName = "Runner"
                ReferencedContainer = "container:Runner.xcodeproj">
             </BuildableReference>
@@ -49,7 +57,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "mi_app.app"
+=======
+            BuildableName = "lab1_fixed.app"
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
@@ -84,7 +96,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "mi_app.app"
+=======
+            BuildableName = "lab1_fixed.app"
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
@@ -101,7 +117,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "mi_app.app"
+=======
+            BuildableName = "lab1_fixed.app"
+>>>>>>> f21ae67533c7680ef69dd38ac1e384faf9bf7a05
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
