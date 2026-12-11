@@ -13,4 +13,13 @@
   final String sistema;
   final String garantia;
   Producto({required this.id, required this.title, required this.precio, required this.categoria, this.imagen = '', this.ram = '', this.disco = '', this.procesador = '', this.pantalla = '', this.bateria = '', this.peso = '', this.sistema = '', this.garantia = ''});
+  factory Producto.fromJson(Map<String, dynamic> json) {
+    return Producto(
+      id: json['id'].toString(),
+      title: json['title']?.toString() ?? '',
+      precio: (json['price'] as num?)?.toDouble() ?? 0.0,
+      categoria: json['category']?.toString() ?? '',
+      imagen: json['thumbnail']?.toString() ?? '',
+    );
+  }
 }
