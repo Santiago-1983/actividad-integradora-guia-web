@@ -32,7 +32,13 @@ class DetalleScreen extends StatelessWidget {
         padding: const EdgeInsets.all(16),
         child: ListView(
           children: [
-            const Icon(Icons.laptop, size: 100, color: Colors.deepPurple),
+            Image.network(
+              producto.imagen,
+              height: 200,
+              fit: BoxFit.cover,
+              errorBuilder: (c, e, s) =>
+                  const Icon(Icons.laptop, size: 100, color: Colors.deepPurple),
+            ),
             Center(
               child: Text(
                 producto.title,
