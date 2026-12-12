@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import '../models/producto.dart';
 import '../services/carrito.dart';
+import '../services/favoritos_service.dart';
 import 'detalle_screen.dart';
+import 'favoritos_screen.dart';
 
 class CatalogoScreen extends StatefulWidget {
   const CatalogoScreen({super.key});
@@ -11,6 +13,63 @@ class CatalogoScreen extends StatefulWidget {
 
 class _CatalogoScreenState extends State<CatalogoScreen> {
   String busqueda = '';
+  final FavoritosService _favoritosService = FavoritosService();
+  Set<String> _idsFavoritos = {};
+
+  @override
+  void initState() {
+    super.initState();
+    _cargarFavoritos();
+  }
+
+  Future<void> _cargarFavoritos() async {
+    final favoritos = await _favoritosService.obtenerFavoritos();
+
+    if (!mounted) return;
+
+    setState(() {
+      _idsFavoritos = favoritos.map((p) => p.id).toSet();
+    });
+  }
+
+  Future<void> _alternarFavorito(Producto producto) async {
+    await _favoritosService.alternarFavorito(producto);
+
+    if (!mounted) return;
+
+    setState(() {
+      if (_idsFavoritos.contains(producto.id)) {
+        _idsFavoritos.remove(producto.id);
+      } else {
+        _idsFavoritos.add(producto.id);
+      }
+    });
+
+    final agregado = _idsFavoritos.contains(producto.id);
+
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text(
+          agregado
+              ? '${producto.title} agregado a favoritos'
+              : '${producto.title} eliminado de favoritos',
+        ),
+        duration: const Duration(seconds: 2),
+      ),
+    );
+  }
+
+  Future<void> _verFavoritos() async {
+    await Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => const FavoritosScreen()),
+    );
+
+    if (mounted) {
+      _cargarFavoritos();
+    }
+  }
+
   final List<Producto> productos = [
     Producto(
       id: '1',
@@ -292,14 +351,31 @@ class _CatalogoScreenState extends State<CatalogoScreen> {
         ),
         title: Text(p.title),
         subtitle: Text('\$${p.precio} - ${p.procesador}'),
-        trailing: ElevatedButton(
-          onPressed: () {
-            Carrito.instance.agregar(p);
-            ScaffoldMessenger.of(
-              context,
-            ).showSnackBar(SnackBar(content: Text('${p.title} agregado')));
-          },
-          child: const Text('Agregar'),
+        trailing: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            IconButton(
+              tooltip: _idsFavoritos.contains(p.id)
+                  ? 'Quitar de favoritos'
+                  : 'Agregar a favoritos',
+              icon: Icon(
+                _idsFavoritos.contains(p.id)
+                    ? Icons.favorite
+                    : Icons.favorite_border,
+                color: _idsFavoritos.contains(p.id) ? Colors.red : Colors.grey,
+              ),
+              onPressed: () => _alternarFavorito(p),
+            ),
+            ElevatedButton(
+              onPressed: () {
+                Carrito.instance.agregar(p);
+                ScaffoldMessenger.of(
+                  context,
+                ).showSnackBar(SnackBar(content: Text('${p.title} agregado')));
+              },
+              child: const Text('Agregar'),
+            ),
+          ],
         ),
         onTap: () => Navigator.push(
           context,
@@ -320,6 +396,31 @@ class _CatalogoScreenState extends State<CatalogoScreen> {
         foregroundColor: Colors.white,
         title: const Text('GUIA WEB - Computadoras'),
         actions: [
+          IconButton(
+            tooltip: 'Mis favoritos',
+            onPressed: _verFavoritos,
+            icon: Stack(
+              children: [
+                const Icon(Icons.favorite),
+                if (_idsFavoritos.isNotEmpty)
+                  Positioned(
+                    right: 0,
+                    top: 0,
+                    child: CircleAvatar(
+                      radius: 9,
+                      backgroundColor: Colors.red,
+                      child: Text(
+                        '${_idsFavoritos.length}',
+                        style: const TextStyle(
+                          fontSize: 11,
+                          color: Colors.white,
+                        ),
+                      ),
+                    ),
+                  ),
+              ],
+            ),
+          ),
           ValueListenableBuilder<List<CartItem>>(
             valueListenable: Carrito.instance.items,
             builder: (c, items, _) {
