@@ -8,6 +8,9 @@ class DetalleScreen extends StatelessWidget {
   const DetalleScreen({super.key, required this.producto});
 
   Widget fila(String titulo, String valor) {
+    if (valor == 'No aplica') {
+      return const SizedBox.shrink();
+    }
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 6),
       child: Row(
